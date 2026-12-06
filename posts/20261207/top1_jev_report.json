@@ -1,0 +1,96 @@
+{
+  "tikhub_sources": [
+    "YouTube KR TOP 1% (최대 177만회)",
+    "Instagram Reels TOP 1% (최대 436만회)"
+  ],
+  "title_scores": [
+    {
+      "id": "H2_잠들고깨어나면",
+      "title": "잠들었다 깨어나니 피부 컨디션이 달라진 이유, 12월 나를 위한 60분 쉼표 | 부산 에스테틱 날신하담 (센텀·대연·동래)",
+      "score": 71.2,
+      "ctr": 2.06,
+      "curiosity": 0.71,
+      "luxury_trust": 0.61,
+      "condition": 0.86
+    },
+    {
+      "id": "H3_얼굴에뭐했어요",
+      "title": "\"얼굴에 뭐 했어요?\" 연말 모임 전 유독 맑아 보이는 사람들의 공통 습관 | 부산 날신하담 에스테틱 (센텀·대연·동래)",
+      "score": 61.3,
+      "ctr": 2.08,
+      "curiosity": 0.77,
+      "luxury_trust": 0.39,
+      "condition": 0.5
+    },
+    {
+      "id": "H1_속건조비밀",
+      "title": "비싼 크림을 발라도 12월 피부가 당기는 진짜 이유? 부산 프라이빗 릴렉스 에스테틱 날신하담 (센텀·대연·동래)",
+      "score": 60.9,
+      "ctr": 2.08,
+      "curiosity": 0.73,
+      "luxury_trust": 0.37,
+      "condition": 0.55
+    },
+    {
+      "id": "H5_얼굴휴식질문",
+      "title": "우리가 매일 쓰는 얼굴과 어깨에도 깊은 휴식이 필요한 이유 | 부산 프리미엄 에스테틱 날신하담 (센텀·대연·동래)",
+      "score": 60.2,
+      "ctr": 1.76,
+      "curiosity": 0.58,
+      "luxury_trust": 0.68,
+      "condition": 0.58
+    },
+    {
+      "id": "H4_닿는결이다르다",
+      "title": "릴렉스 케어라고 다 같지 않은 이유, 닿는 결이 다른 1:1 프라이빗 공간 | 부산 날신하담 (센텀·대연·동래)",
+      "score": 59.8,
+      "ctr": 1.8,
+      "curiosity": 0.67,
+      "luxury_trust": 0.62,
+      "condition": 0.48
+    }
+  ],
+  "winner_title": {
+    "id": "H2_잠들고깨어나면",
+    "title": "잠들었다 깨어나니 피부 컨디션이 달라진 이유, 12월 나를 위한 60분 쉼표 | 부산 에스테틱 날신하담 (센텀·대연·동래)",
+    "score": 71.2,
+    "ctr": 2.06,
+    "curiosity": 0.71,
+    "luxury_trust": 0.61,
+    "condition": 0.86
+  },
+  "thumb_scores": [
+    {
+      "id": "T3_얼굴에뭐했어요딥스파",
+      "score": 69.4,
+      "ctr": 2.08,
+      "curiosity": 0.79,
+      "condition": 0.87,
+      "readability": 0.24
+    },
+    {
+      "id": "T2_최상컨디션스파스위트",
+      "score": 65.5,
+      "ctr": 1.97,
+      "curiosity": 0.72,
+      "condition": 0.86,
+      "readability": 0.2
+    },
+    {
+      "id": "T1_속건조질문크림",
+      "score": 62.2,
+      "ctr": 1.81,
+      "curiosity": 0.73,
+      "condition": 0.77,
+      "readability": 0.24
+    }
+  ],
+  "winner_thumb": {
+    "id": "T3_얼굴에뭐했어요딥스파",
+    "score": 69.4,
+    "ctr": 2.08,
+    "curiosity": 0.79,
+    "condition": 0.87,
+    "readability": 0.24
+  }
+}
